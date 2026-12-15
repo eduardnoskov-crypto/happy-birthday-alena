@@ -82,6 +82,21 @@
     .moment h3 { margin: 17px 0 12px; font: 400 25px var(--serif); }
     .moment p { margin: 0; color: var(--muted); font: 15px/1.75 var(--serif); }
 
+    .family { position: relative; overflow: hidden; background: #efe2d6; padding: 112px 7% 120px; }
+    .family-inner { max-width: 1120px; margin: auto; display: grid; grid-template-columns: 1.02fr .98fr; gap: 7%; align-items: center; }
+    .family .section-kicker { color: var(--gold); }
+    .family h2 { margin: 15px 0 24px; font: 400 clamp(38px, 5vw, 62px)/1.05 var(--serif); letter-spacing: -.035em; }
+    .family h2 em { color: var(--wine); }
+    .family-lead { margin: 0 0 20px; max-width: 500px; color: #4d433d; font: 19px/1.75 var(--serif); }
+    .family-note { width: fit-content; margin: 0; padding: 16px 22px; background: rgba(255,250,243,.65); border-left: 2px solid var(--wine); color: var(--wine); font: italic 20px/1.55 var(--serif); }
+    .family-collage { position: relative; min-height: 660px; }
+    .family-photo { margin: 0; padding: 12px 12px 0; background: #fcf7ef; box-shadow: 0 22px 45px rgba(73,45,30,.22), 0 3px 8px rgba(73,45,30,.12); }
+    .family-photo img { display: block; width: 100%; height: auto; }
+    .family .zoomable:focus-visible { outline-color: var(--wine); }
+    .family-photo figcaption { padding: 11px 4px 13px; text-align: center; color: #6a4a41; font: italic 15px/1.3 var(--serif); }
+    .family-photo--main { position: absolute; top: 0; right: 0; width: 60%; transform: rotate(1.6deg); z-index: 1; }
+    .family-photo--side { position: absolute; left: 0; bottom: 0; width: 52%; transform: rotate(-2.2deg); z-index: 2; }
+
     .gallery { background: #2a2523; color: #f8f0e5; padding: 100px 7% 112px; }
     .gallery-inner { max-width: 1120px; margin: auto; }
     .gallery-head { display: flex; justify-content: space-between; align-items: end; margin-bottom: 43px; }
@@ -90,20 +105,22 @@
     .gallery-aside { text-align: right; }
     .gallery-head p { margin: 0; color: #c8bcb2; font: italic 15px var(--serif); }
     .gallery-hint { display: block; margin-top: 10px; color: #a99b90; font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
-    .photo-grid { display: grid; grid-template-columns: 1.2fr .5fr .5fr; grid-template-rows: auto auto; gap: 13px; }
+    .photo-grid { display: grid; grid-template-columns: 2.667fr 1fr 1fr 1.5fr; grid-template-rows: auto auto; gap: 13px; }
     .photo-grid figure { margin: 0; overflow: hidden; position: relative; background: #403632; min-width: 0; }
-    .photo-grid figure:first-child { grid-column: 1; grid-row: 1 / span 2; }
-    .photo-grid figure:nth-child(2) { grid-column: 2; grid-row: 1; aspect-ratio: 3 / 4; }
-    .photo-grid figure:nth-child(3) { grid-column: 3; grid-row: 1; aspect-ratio: 3 / 4; }
-    .photo-grid figure:last-child { grid-column: 2 / span 2; grid-row: 2; aspect-ratio: 16 / 10; }
+    .photo--archive { grid-column: 1; grid-row: 1 / span 2; }
+    .photo--grown { grid-column: 2; grid-row: 1; aspect-ratio: 3 / 4; }
+    .photo--portrait { grid-column: 3; grid-row: 1; aspect-ratio: 3 / 4; }
+    .photo--casual { grid-column: 2 / span 2; grid-row: 2; aspect-ratio: 3 / 2; }
+    .photo--elegant { grid-column: 4; grid-row: 1 / span 2; }
     .photo-grid img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .92; transition: transform .5s, opacity .5s; }
     .zoomable { cursor: zoom-in; }
     .photo-grid figure:hover img { transform: scale(1.035); opacity: 1; }
     .gallery .zoomable:focus-visible { outline-color: #f8f0e5; }
-    .photo-grid figure:first-child img { object-position: center; }
-    .photo-grid figure:nth-child(2) img { object-position: center 30%; }
-    .photo-grid figure:nth-child(3) img { object-position: center 28%; }
-    .photo-grid figure:last-child img { object-position: center top; }
+    .photo--archive img { object-position: center; }
+    .photo--grown img { object-position: center 30%; }
+    .photo--portrait img { object-position: center 28%; }
+    .photo--casual img { object-position: center top; }
+    .photo--elegant img { object-position: center top; }
 
     .painting {
       position: relative; overflow: hidden; color: #f6efe5; padding: 112px 7% 122px;
@@ -150,7 +167,7 @@
     .reveal-button { border: 1px solid var(--wine); background: transparent; padding: 15px 23px; margin-top: 25px; color: var(--wine); font: 12px var(--sans); text-transform: uppercase; letter-spacing: .13em; cursor: pointer; transition: background .2s, color .2s; }
     .reveal-button:hover, .reveal-button:focus-visible { background: var(--wine); color: white; }
     .hidden-wish { max-width: 550px; margin: 0 auto; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .7s ease, opacity .5s ease, margin .5s ease; }
-    .hidden-wish.open { max-height: 250px; margin-top: 29px; opacity: 1; }
+    .hidden-wish.open { max-height: 330px; margin-top: 29px; opacity: 1; }
     .hidden-wish p { color: #5d5149; font: 19px/1.8 var(--serif); margin: 0; }
     .lightbox {
       position: fixed; inset: 0; margin: auto; padding: 28px;
@@ -180,6 +197,20 @@
     @keyframes modal-in { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: scale(1); } }
     footer { border-top: 1px solid var(--line); padding: 22px 6.5%; text-align: center; color: var(--muted); font: italic 13px var(--serif); }
 
+    @media (max-width: 900px) {
+      .family-inner { grid-template-columns: 1fr; gap: 42px; }
+      .family-copy { text-align: center; }
+      .family-lead, .family-note { margin-left: auto; margin-right: auto; }
+      .family-note { max-width: 560px; }
+      .family-collage { display: flex; align-items: flex-start; justify-content: center; gap: 12px; width: 100%; max-width: 480px; min-height: 0; margin: 0 auto; }
+      .family-photo--main { position: static; flex: 0 0 auto; width: 55%; margin: 0; transform: rotate(1.4deg); }
+      .family-photo--side { position: static; flex: 0 0 auto; width: 42%; margin: 62px 0 0; transform: rotate(-2deg); }
+      .photo-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 9px; }
+      .photo--archive { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 1 / 1; }
+      .photo--grown, .photo--portrait { grid-column: auto; grid-row: auto; aspect-ratio: 3 / 4; }
+      .photo--casual { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 3 / 2; }
+      .photo--elegant { grid-column: 1 / -1; grid-row: auto; justify-self: center; width: min(100%, 320px); aspect-ratio: 596 / 1060; }
+    }
     @media (max-width: 760px) {
       .topline { padding: 21px 6%; font-size: 9px; }
       .topline span:last-child { letter-spacing: .1em; }
@@ -196,14 +227,16 @@
       .moments { grid-template-columns: 1fr; gap: 28px; }
       .moment { padding-top: 17px; }
       .moment h3 { margin: 10px 0 7px; }
+      .family { padding: 78px 7% 88px; }
+      .family-inner { gap: 34px; }
+      .family-lead { font-size: 17px; line-height: 1.7; }
+      .family-note { padding: 14px 17px; font-size: 18px; }
+      .family-photo { padding: 9px 9px 0; }
+      .family-photo figcaption { padding: 9px 2px 10px; font-size: 14px; }
+      .family-photo--side { margin-top: 46px; }
       .gallery { padding: 76px 7%; }
       .gallery-head { display: block; }
       .gallery-aside { margin-top: 17px; text-align: left; }
-      .photo-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 9px; }
-      .photo-grid figure:first-child { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 1 / 1; }
-      .photo-grid figure:nth-child(2),
-      .photo-grid figure:nth-child(3) { grid-column: auto; grid-row: auto; aspect-ratio: 3 / 4; }
-      .photo-grid figure:last-child { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 3 / 2; }
       .painting { padding: 78px 7% 88px; }
       .painting-inner { grid-template-columns: 1fr; gap: 38px; }
       .painting-copy { text-align: center; }
@@ -215,7 +248,7 @@
       .wish { padding: 83px 8% 94px; }
       .wish:before { top: 35px; left: 8%; }
       .wish:after { bottom: 34px; right: 8%; }
-      .hidden-wish.open { max-height: 330px; }
+      .hidden-wish.open { max-height: 480px; }
       .lightbox { padding: 18px 12px; }
       .lightbox-image img { max-height: calc(100vh - 175px); }
       .lightbox-bar { gap: 8px; margin-top: 12px; }
@@ -284,6 +317,27 @@
         </div>
       </section>
 
+      <section class="family" id="family" aria-labelledby="family-title">
+        <div class="family-inner">
+          <div class="family-copy">
+            <div class="section-kicker">Самое главное</div>
+            <h2 id="family-title">Любви становится <em>больше.</em></h2>
+            <p class="family-lead">Позже в семье появилась лапочка-дочка. А ещё Алёна приняла в семью и чужого ребёнка, ставшего родным. Всех она растила и воспитывала одинаково: с большой любовью, заботой и ответственностью.</p>
+            <p class="family-note">А в этом году в семье появилась ещё одна радость — чудесная внучка.</p>
+          </div>
+          <div class="family-collage">
+            <figure class="family-photo family-photo--main">
+              <img class="zoomable" src="photo_2026-12-15_17-46-53.jpg" width="866" height="1280" alt="Алёна с новорождённой внучкой на руках" data-caption="Бабушка и внучка" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с внучкой">
+              <figcaption>Бабушка и внучка</figcaption>
+            </figure>
+            <figure class="family-photo family-photo--side">
+              <img class="zoomable" src="photo_2026-12-15_17-46-50.jpg" width="848" height="1280" alt="Алёна с детьми и близкими на прогулке" data-caption="Семья растёт" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми и близкими">
+              <figcaption>Семья растёт</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
       <section class="gallery" aria-labelledby="gallery-title">
         <div class="gallery-inner">
           <div class="gallery-head">
@@ -297,11 +351,11 @@
             </div>
           </div>
           <div class="photo-grid">
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-13.jpg" width="640" height="640" alt="Алёна с детьми на семейном архивном снимке" data-caption="Алёна с детьми — семейный архив" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми, семейный архив"></figure>
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-18.jpg" width="853" height="1280" alt="Алёна с детьми на прогулке" data-caption="Алёна с детьми — подросли" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми — подросли"></figure>
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-17.jpg" width="936" height="1404" alt="Портрет Алёны в белом свитере" data-caption="Портрет Алёны" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: портрет Алёны"></figure>
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-19 (2).jpg" width="1280" height="853" alt="Алёна в белой футболке и джинсах сидит рядом с сумкой" data-caption="Алёна — лёгкая и настоящая" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
-            </figure>
+            <figure class="photo--archive"><img class="zoomable" src="photo_2026-12-14_18-47-13.jpg" width="640" height="640" alt="Алёна с детьми на семейном архивном снимке" data-caption="Алёна с детьми — семейный архив" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми, семейный архив"></figure>
+            <figure class="photo--grown"><img class="zoomable" src="photo_2026-12-14_18-47-18.jpg" width="853" height="1280" alt="Алёна с детьми на прогулке" data-caption="Алёна с детьми — подросли" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми — подросли"></figure>
+            <figure class="photo--portrait"><img class="zoomable" src="photo_2026-12-14_18-47-17.jpg" width="936" height="1404" alt="Портрет Алёны в белом свитере" data-caption="Портрет Алёны" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: портрет Алёны"></figure>
+            <figure class="photo--casual"><img class="zoomable" src="photo_2026-12-14_18-47-19 (2).jpg" width="1280" height="853" alt="Алёна в белой футболке и джинсах сидит рядом с сумкой" data-caption="Алёна — лёгкая и настоящая" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна"></figure>
+            <figure class="photo--elegant"><img class="zoomable" src="photo_2026-12-15_17-46-56.jpg" width="596" height="1060" alt="Алёна в чёрном бархатном жакете на бирюзовом фоне" data-caption="Элегантность и достоинство" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна, элегантный портрет"></figure>
           </div>
         </div>
       </section>
@@ -330,7 +384,7 @@
         <p class="wish-lead">В свой день можно не спешить, ничего не решать и просто принимать любовь.</p>
         <button class="reveal-button" type="button" aria-expanded="false" aria-controls="hidden-wish">Открыть пожелание</button>
         <div class="hidden-wish" id="hidden-wish" aria-live="polite">
-          <p>Алёна, пусть рядом всегда будут любимые люди, в доме — тепло и смех, а впереди — много поводов радоваться. Желаем здоровья, лёгкости, вдохновения и времени на себя. Оставайся такой же сильной, надёжной и прекрасной. С днём рождения! ♥</p>
+          <p>Алёна, пусть рядом всегда будут любимые люди, в доме — тепло и смех, а впереди — много поводов радоваться. Пусть дети и маленькая внучка радуют каждый день, а у тебя всегда находится время для себя, силы и вдохновение. Оставайся такой же сильной, надёжной и прекрасной. С днём рождения! ♥</p>
         </div>
       </section>
     </main>
