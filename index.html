@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe5">
+  <meta name="description" content="Тёплое поздравление для Алёны Куликовой — женщины с большим сердцем и красивой историей.">
+  <title>С днём рождения, Алёна!</title>
+  <style>
+    :root {
+      --paper: #f6efe5;
+      --ink: #29231f;
+      --wine: #762f39;
+      --rose: #bd7773;
+      --gold: #ae8855;
+      --muted: #716861;
+      --line: rgba(91, 62, 48, .18);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .page { overflow: hidden; }
+    .topline {
+      display: flex; justify-content: space-between; align-items: center;
+      max-width: 1320px; margin: auto; padding: 27px 6.5%;
+      color: var(--muted); font-size: 11px; letter-spacing: .19em; text-transform: uppercase;
+    }
+    .topline .heart { color: var(--wine); font-size: 17px; margin-right: 8px; }
+    .hero {
+      min-height: 690px; max-width: 1320px; margin: 0 auto;
+      padding: 34px 6.5% 90px; display: grid; grid-template-columns: 1fr .93fr;
+      align-items: center; gap: 7%; position: relative;
+    }
+    .hero-copy { position: relative; z-index: 1; padding: 30px 0 42px; }
+    .eyebrow { color: var(--wine); text-transform: uppercase; letter-spacing: .23em; font-size: 11px; font-weight: 600; }
+    h1 { font: 400 clamp(58px, 8vw, 112px)/.93 var(--serif); letter-spacing: -.055em; margin: 28px 0 24px; }
+    h1 span { color: var(--wine); font-style: italic; }
+    .hero-intro { max-width: 460px; color: #5e554f; font: 19px/1.7 var(--serif); }
+    .hero-intro strong { color: var(--ink); font-weight: 400; }
+    .hero-link { display: inline-flex; gap: 13px; align-items: center; margin-top: 29px; text-decoration: none; color: var(--wine); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+    .hero-link b { font-size: 20px; font-weight: 400; transition: transform .2s; }
+    .hero-link:hover b { transform: translateY(4px); }
+    .hero-photo { height: min(590px, 67vw); min-height: 410px; position: relative; }
+    .hero-photo:before { content: ""; position: absolute; inset: 20px -20px -20px 20px; border: 1px solid var(--gold); }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 27%; position: relative; display: block; filter: saturate(.86); }
+    .photo-note { position: absolute; bottom: -1px; left: -40px; background: var(--paper); padding: 16px 21px; font: italic 15px var(--serif); color: var(--wine); }
+    .side-mark { position: absolute; right: 2%; top: 16%; writing-mode: vertical-rl; color: rgba(118,47,57,.58); font: italic 13px var(--serif); letter-spacing: .12em; }
+
+    .intro-section { background: #ede3d6; padding: 100px 8%; text-align: center; }
+    .intro-section .overline, .section-kicker { color: var(--gold); font-size: 10px; text-transform: uppercase; letter-spacing: .24em; }
+    .intro-section h2 { max-width: 790px; margin: 23px auto 24px; font: 400 clamp(31px, 4.6vw, 58px)/1.13 var(--serif); letter-spacing: -.025em; }
+    .intro-section h2 em { color: var(--wine); font-weight: 400; }
+    .intro-section p { max-width: 565px; margin: auto; color: var(--muted); font: 17px/1.8 var(--serif); }
+    .ornament { display: flex; align-items: center; justify-content: center; gap: 13px; margin-top: 36px; color: var(--rose); }
+    .ornament:before, .ornament:after { content: ""; height: 1px; width: 48px; background: var(--line); }
+
+    .story { max-width: 1120px; margin: 0 auto; padding: 112px 7% 106px; }
+    .story-heading { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: end; margin-bottom: 65px; }
+    .story-heading h2 { font: 400 clamp(38px, 5vw, 64px)/1 var(--serif); letter-spacing: -.04em; margin: 15px 0 0; }
+    .story-heading p { max-width: 390px; margin: 0; color: var(--muted); font: 16px/1.8 var(--serif); }
+    .moments { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; }
+    .moment { border-top: 1px solid var(--line); padding-top: 23px; }
+    .moment .number { color: var(--rose); font: italic 16px var(--serif); }
+    .moment h3 { margin: 17px 0 12px; font: 400 25px var(--serif); }
+    .moment p { margin: 0; color: var(--muted); font: 15px/1.75 var(--serif); }
+
+    .gallery { background: #2a2523; color: #f8f0e5; padding: 100px 7% 112px; }
+    .gallery-inner { max-width: 1120px; margin: auto; }
+    .gallery-head { display: flex; justify-content: space-between; align-items: end; margin-bottom: 43px; }
+    .gallery .section-kicker { color: #c89b72; }
+    .gallery h2 { margin: 14px 0 0; font: 400 clamp(38px, 5vw, 60px)/1 var(--serif); letter-spacing: -.035em; }
+    .gallery-head p { color: #c8bcb2; font: italic 15px var(--serif); }
+    .photo-grid { display: grid; grid-template-columns: 1.15fr .85fr 1fr; grid-template-rows: 220px 220px; gap: 13px; }
+    .photo-grid figure { margin: 0; overflow: hidden; position: relative; background: #403632; }
+    .photo-grid figure:first-child { grid-row: span 2; }
+    .photo-grid figure:last-child { grid-column: span 2; }
+    .photo-grid img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .9; transition: transform .5s, opacity .5s; }
+    .zoomable { cursor: zoom-in; }
+    .photo-grid figure:hover img { transform: scale(1.035); opacity: 1; }
+    .photo-grid figure:first-child img { object-position: center 23%; }
+    .photo-grid figure:nth-child(2) img { object-position: center 34%; }
+    .photo-grid figure:last-child img { object-position: center 42%; }
+
+    .wish { padding: 112px 7% 120px; text-align: center; position: relative; }
+    .wish:before { content: "✳"; position: absolute; top: 60px; left: 12%; color: #d7c3a6; font-size: 25px; }
+    .wish:after { content: "✳"; position: absolute; bottom: 67px; right: 13%; color: #d7c3a6; font-size: 19px; }
+    .wish h2 { margin: 15px auto 20px; max-width: 700px; font: 400 clamp(40px, 6vw, 72px)/1.04 var(--serif); letter-spacing: -.04em; }
+    .wish h2 em { color: var(--wine); }
+    .wish-lead { color: var(--muted); font: 17px/1.8 var(--serif); }
+    .reveal-button { border: 1px solid var(--wine); background: transparent; padding: 15px 23px; margin-top: 25px; color: var(--wine); font: 12px var(--sans); text-transform: uppercase; letter-spacing: .13em; cursor: pointer; transition: background .2s, color .2s; }
+    .reveal-button:hover, .reveal-button:focus-visible { background: var(--wine); color: white; }
+    .hidden-wish { max-width: 550px; margin: 0 auto; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .7s ease, opacity .5s ease, margin .5s ease; }
+    .hidden-wish.open { max-height: 250px; margin-top: 29px; opacity: 1; }
+    .hidden-wish p { color: #5d5149; font: 19px/1.8 var(--serif); margin: 0; }
+    .lightbox {
+      position: fixed; inset: 0; margin: auto; padding: 28px;
+      width: min(920px, calc(100vw - 32px)); max-width: none;
+      max-height: calc(100vh - 32px); overflow: visible;
+      border: 1px solid rgba(255,255,255,.32); background: #211d1c; color: #fff;
+      box-shadow: 0 24px 100px rgba(0,0,0,.45); text-align: center;
+    }
+    .lightbox[open] { animation: modal-in .25s ease-out both; }
+    .lightbox::backdrop { background: rgba(25,20,19,.86); backdrop-filter: blur(7px); }
+    .lightbox-close {
+      position: absolute; z-index: 3; top: 10px; right: 12px; border: 0;
+      background: rgba(25,20,19,.72); color: #fff; padding: 9px 13px;
+      font: 12px var(--sans); letter-spacing: .08em; cursor: pointer;
+    }
+    .lightbox-image { position: relative; z-index: 1; display: grid; place-items: center; min-height: 180px; }
+    .lightbox-image img { display: block; max-width: 100%; max-height: calc(100vh - 130px); object-fit: contain; box-shadow: 0 8px 40px rgba(0,0,0,.35); }
+    .lightbox-caption { position: relative; z-index: 1; margin: 16px 0 0; color: #ead9c5; font: italic 15px var(--serif); }
+    .lightbox-confetti { position: fixed; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
+    .confetti-piece { position: absolute; top: -12vh; left: var(--x); width: var(--size); height: calc(var(--size) * 1.65); border-radius: 2px; background: var(--color); opacity: .9; animation: confetti-fall var(--duration) var(--delay) ease-in both; }
+    @keyframes confetti-fall { 0% { transform: translate3d(0,-5vh,0) rotate(0deg); } 100% { transform: translate3d(var(--drift),110vh,0) rotate(var(--spin)); } }
+    @keyframes modal-in { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: scale(1); } }
+    footer { border-top: 1px solid var(--line); padding: 22px 6.5%; text-align: center; color: var(--muted); font: italic 13px var(--serif); }
+
+    @media (max-width: 760px) {
+      .topline { padding: 21px 6%; font-size: 9px; }
+      .topline span:last-child { letter-spacing: .1em; }
+      .hero { display: flex; flex-direction: column; align-items: stretch; gap: 28px; padding: 18px 7% 76px; min-height: 0; }
+      .hero-copy { padding: 25px 0 0; }
+      h1 { font-size: clamp(62px, 17vw, 92px); margin: 21px 0 17px; }
+      .hero-intro { font-size: 17px; }
+      .hero-photo { height: 105vw; min-height: 390px; max-height: 560px; margin: 0 10px 0 0; }
+      .side-mark { display: none; }
+      .intro-section { padding: 75px 8%; }
+      .intro-section p { font-size: 16px; }
+      .story { padding: 78px 8%; }
+      .story-heading { grid-template-columns: 1fr; gap: 23px; margin-bottom: 40px; }
+      .moments { grid-template-columns: 1fr; gap: 28px; }
+      .moment { padding-top: 17px; }
+      .moment h3 { margin: 10px 0 7px; }
+      .gallery { padding: 76px 7%; }
+      .gallery-head { display: block; }
+      .gallery-head p { margin-top: 17px; }
+      .photo-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 270px 180px 180px; gap: 9px; }
+      .photo-grid figure:first-child { grid-row: span 2; }
+      .photo-grid figure:last-child { grid-column: span 2; }
+      .wish { padding: 83px 8% 94px; }
+      .wish:before { top: 35px; left: 8%; }
+      .wish:after { bottom: 34px; right: 8%; }
+      .hidden-wish.open { max-height: 330px; }
+      .lightbox { padding: 18px 12px; }
+      .lightbox-image img { max-height: calc(100vh - 105px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *:before, *:after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .confetti-piece { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topline">
+      <span><b class="heart">♥</b>С любовью</span>
+      <span>Сегодня — день Алёны</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <div class="eyebrow">11 декабря · особенный день</div>
+          <h1 id="page-title">С днём<br>рождения,<br><span>Алёна!</span></h1>
+          <p class="hero-intro">Есть люди, рядом с которыми всё становится <strong>надёжнее, теплее и как-то правильнее.</strong> Сегодня хочется сказать: как же здорово, что ты есть.</p>
+          <a class="hero-link" href="#пожелание">Для тебя <b>↓</b></a>
+        </div>
+        <div class="hero-photo">
+          <img class="zoomable" src="photo_2026-12-14_18-47-19.jpg" alt="Улыбающаяся Алёна" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
+          <div class="photo-note">Твой день. Твоя улыбка.</div>
+        </div>
+        <div class="side-mark" aria-hidden="true">С любовью — в этот день и всегда</div>
+      </section>
+
+      <section class="intro-section">
+        <div class="overline">Не про даты. Про тебя.</div>
+        <h2>За любыми большими делами всегда стоит <em>большое сердце.</em></h2>
+        <p>Ты умеешь быть сильной — и при этом заботливой. Держать слово, поддерживать близких, создавать уют и идти вперёд, даже когда дел больше, чем часов в сутках. В этом вся твоя особенная магия.</p>
+        <div class="ornament" aria-hidden="true">✳</div>
+      </section>
+
+      <section class="story" aria-labelledby="story-title">
+        <div class="story-heading">
+          <div>
+            <div class="section-kicker">Твоя история — в нескольких строках</div>
+            <h2 id="story-title">Всё по любви<br>и с характером.</h2>
+          </div>
+          <p>Не сухая биография, а маленькое напоминание о том, сколько всего ты умеешь совмещать — и как красиво у тебя это получается.</p>
+        </div>
+        <div class="moments">
+          <article class="moment">
+            <div class="number">01 / С самого начала</div>
+            <h3>Семья — твоя сила</h3>
+            <p>В восемнадцать началась семейная жизнь, а вскоре появился сын. И рядом с новой большой ролью всегда находились силы учиться, заботиться и быть опорой.</p>
+          </article>
+          <article class="moment">
+            <div class="number">02 / С упорством</div>
+            <h3>Учёба и дело</h3>
+            <p>После школы № 116 — Гуманитарный университет и юридическое образование. А ещё вечерняя подработка: ты не ждала удобного момента, а шаг за шагом строила свою дорогу.</p>
+          </article>
+          <article class="moment">
+            <div class="number">03 / Уже почти 30 лет</div>
+            <h3>Верность своему пути</h3>
+            <p>После института ты стала исполнительным директором компании в мире металлов и ферросплавов. Почти три десятилетия ответственности, труда и преданности своему делу.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-inner">
+          <div class="gallery-head">
+            <div>
+              <div class="section-kicker">Мгновения, которые хочется хранить</div>
+              <h2 id="gallery-title">Тёплые кадры</h2>
+            </div>
+            <p>Самое ценное — то, что рядом.</p>
+          </div>
+          <div class="photo-grid">
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-13.jpg" alt="Алёна с детьми — семейный архивный снимок" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми"></figure>
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-18.jpg" alt="Алёна с близкими" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с близкими"></figure>
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-17.jpg" alt="Портрет Алёны" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: портрет Алёны"></figure>
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-19 (2).jpg" alt="Алёна — лёгкая и настоящая" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="wish" id="пожелание" aria-labelledby="wish-title">
+        <div class="section-kicker">От всего сердца</div>
+        <h2 id="wish-title">Пусть жизнь чаще<br>балует <em>тебя.</em></h2>
+        <p class="wish-lead">Сегодня можно не спешить, ничего не решать и просто принимать любовь.</p>
+        <button class="reveal-button" type="button" aria-expanded="false" aria-controls="hidden-wish">Открыть пожелание</button>
+        <div class="hidden-wish" id="hidden-wish" aria-live="polite">
+          <p>Алёна, пусть рядом всегда будут любимые люди, в доме — тепло и смех, а впереди — много поводов радоваться. Желаем здоровья, лёгкости, вдохновения и времени на себя. Оставайся такой же сильной, надёжной и прекрасной. С днём рождения! ♥</p>
+        </div>
+      </section>
+    </main>
+    <dialog class="lightbox" aria-label="Увеличенное фото">
+      <button class="lightbox-close" type="button" aria-label="Закрыть просмотр">Закрыть ×</button>
+      <div class="lightbox-confetti" aria-hidden="true"></div>
+      <div class="lightbox-image"><img src="" alt=""></div>
+      <p class="lightbox-caption"></p>
+    </dialog>
+    <footer>С днём рождения, Алёна Владимировна. Этот день — о тебе.</footer>
+  </div>
+  <script>
+    const button = document.querySelector('.reveal-button');
+    const wish = document.querySelector('#hidden-wish');
+    button.addEventListener('click', () => {
+      const isOpen = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!isOpen));
+      wish.classList.toggle('open', !isOpen);
+      button.textContent = isOpen ? 'Открыть пожелание' : 'Спрятать пожелание';
+    });
+
+    const lightbox = document.querySelector('.lightbox');
+    const lightboxImage = lightbox.querySelector('.lightbox-image img');
+    const lightboxCaption = lightbox.querySelector('.lightbox-caption');
+    const confettiBox = lightbox.querySelector('.lightbox-confetti');
+    const colors = ['#e9bd74', '#d87979', '#f4e8d2', '#a8bd91', '#dba1af'];
+    function openPhoto(photo) {
+      lightboxImage.src = photo.currentSrc || photo.src;
+      lightboxImage.alt = photo.alt;
+      lightboxCaption.textContent = photo.alt;
+      confettiBox.replaceChildren();
+      for (let i = 0; i < 48; i++) {
+        const piece = document.createElement('span');
+        piece.className = 'confetti-piece';
+        piece.style.setProperty('--x', `${Math.random() * 100}%`);
+        piece.style.setProperty('--size', `${5 + Math.random() * 7}px`);
+        piece.style.setProperty('--color', colors[i % colors.length]);
+        piece.style.setProperty('--duration', `${2.3 + Math.random() * 2.2}s`);
+        piece.style.setProperty('--delay', `${Math.random() * .8}s`);
+        piece.style.setProperty('--drift', `${Math.random() * 180 - 90}px`);
+        piece.style.setProperty('--spin', `${Math.random() * 900 - 450}deg`);
+        confettiBox.append(piece);
+      }
+      lightbox.showModal();
+    }
+    document.querySelectorAll('.zoomable').forEach((photo) => {
+      photo.addEventListener('click', () => openPhoto(photo));
+      photo.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openPhoto(photo);
+        }
+      });
+    });
+    lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox) lightbox.close();
+    });
+    lightbox.addEventListener('close', () => {
+      confettiBox.replaceChildren();
+      lightboxImage.removeAttribute('src');
+    });
+  </script>
+</body>
+</html>
