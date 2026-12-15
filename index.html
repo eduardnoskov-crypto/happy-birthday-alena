@@ -5,15 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6efe5">
   <meta name="description" content="Тёплое поздравление для Алёны Куликовой — женщины с большим сердцем и красивой историей.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="С днём рождения, Алёна!">
+  <meta property="og:description" content="Тёплое поздравление для Алёны — женщины с большим сердцем и красивой историей.">
+  <meta property="og:image" content="https://eduardnoskov-crypto.github.io/happy-birthday-alena/photo_2026-12-14_18-47-19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23762f39'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='%23f6efe5'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
   <title>С днём рождения, Алёна!</title>
   <style>
     :root {
       --paper: #f6efe5;
       --ink: #29231f;
       --wine: #762f39;
-      --rose: #bd7773;
-      --gold: #ae8855;
-      --muted: #716861;
+      --rose: #9a4c4c;
+      --gold: #875c2e;
+      --muted: #675e57;
       --line: rgba(91, 62, 48, .18);
       --serif: Georgia, "Times New Roman", serif;
       --sans: "Segoe UI", Arial, sans-serif;
@@ -28,6 +35,7 @@
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     .page { overflow: hidden; }
     .topline {
       display: flex; justify-content: space-between; align-items: center;
@@ -49,6 +57,7 @@
     .hero-link { display: inline-flex; gap: 13px; align-items: center; margin-top: 29px; text-decoration: none; color: var(--wine); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
     .hero-link b { font-size: 20px; font-weight: 400; transition: transform .2s; }
     .hero-link:hover b { transform: translateY(4px); }
+    .hero-link:hover { text-decoration: underline; text-underline-offset: 5px; }
     .hero-photo { height: min(590px, 67vw); min-height: 410px; position: relative; }
     .hero-photo:before { content: ""; position: absolute; inset: 20px -20px -20px 20px; border: 1px solid var(--gold); }
     .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 27%; position: relative; display: block; filter: saturate(.86); }
@@ -64,8 +73,8 @@
     .ornament:before, .ornament:after { content: ""; height: 1px; width: 48px; background: var(--line); }
 
     .story { max-width: 1120px; margin: 0 auto; padding: 112px 7% 106px; }
-    .story-heading { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: end; margin-bottom: 65px; }
-    .story-heading h2 { font: 400 clamp(38px, 5vw, 64px)/1 var(--serif); letter-spacing: -.04em; margin: 15px 0 0; }
+    .story-heading { display: grid; grid-template-columns: 1.08fr .92fr; gap: 6%; align-items: end; margin-bottom: 65px; }
+    .story-heading h2 { font: 400 clamp(38px, 4vw, 56px)/1.04 var(--serif); letter-spacing: -.035em; margin: 15px 0 0; }
     .story-heading p { max-width: 390px; margin: 0; color: var(--muted); font: 16px/1.8 var(--serif); }
     .moments { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; }
     .moment { border-top: 1px solid var(--line); padding-top: 23px; }
@@ -78,17 +87,23 @@
     .gallery-head { display: flex; justify-content: space-between; align-items: end; margin-bottom: 43px; }
     .gallery .section-kicker { color: #c89b72; }
     .gallery h2 { margin: 14px 0 0; font: 400 clamp(38px, 5vw, 60px)/1 var(--serif); letter-spacing: -.035em; }
-    .gallery-head p { color: #c8bcb2; font: italic 15px var(--serif); }
-    .photo-grid { display: grid; grid-template-columns: 1.15fr .85fr 1fr; grid-template-rows: 220px 220px; gap: 13px; }
-    .photo-grid figure { margin: 0; overflow: hidden; position: relative; background: #403632; }
-    .photo-grid figure:first-child { grid-row: span 2; }
-    .photo-grid figure:last-child { grid-column: span 2; }
-    .photo-grid img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .9; transition: transform .5s, opacity .5s; }
+    .gallery-aside { text-align: right; }
+    .gallery-head p { margin: 0; color: #c8bcb2; font: italic 15px var(--serif); }
+    .gallery-hint { display: block; margin-top: 10px; color: #a99b90; font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
+    .photo-grid { display: grid; grid-template-columns: 1.2fr .5fr .5fr; grid-template-rows: auto auto; gap: 13px; }
+    .photo-grid figure { margin: 0; overflow: hidden; position: relative; background: #403632; min-width: 0; }
+    .photo-grid figure:first-child { grid-column: 1; grid-row: 1 / span 2; }
+    .photo-grid figure:nth-child(2) { grid-column: 2; grid-row: 1; aspect-ratio: 3 / 4; }
+    .photo-grid figure:nth-child(3) { grid-column: 3; grid-row: 1; aspect-ratio: 3 / 4; }
+    .photo-grid figure:last-child { grid-column: 2 / span 2; grid-row: 2; aspect-ratio: 16 / 10; }
+    .photo-grid img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .92; transition: transform .5s, opacity .5s; }
     .zoomable { cursor: zoom-in; }
     .photo-grid figure:hover img { transform: scale(1.035); opacity: 1; }
-    .photo-grid figure:first-child img { object-position: center 23%; }
-    .photo-grid figure:nth-child(2) img { object-position: center 34%; }
-    .photo-grid figure:last-child img { object-position: center 42%; }
+    .gallery .zoomable:focus-visible { outline-color: #f8f0e5; }
+    .photo-grid figure:first-child img { object-position: center; }
+    .photo-grid figure:nth-child(2) img { object-position: center 30%; }
+    .photo-grid figure:nth-child(3) img { object-position: center 28%; }
+    .photo-grid figure:last-child img { object-position: center top; }
 
     .wish { padding: 112px 7% 120px; text-align: center; position: relative; }
     .wish:before { content: "✳"; position: absolute; top: 60px; left: 12%; color: #d7c3a6; font-size: 25px; }
@@ -115,9 +130,14 @@
       background: rgba(25,20,19,.72); color: #fff; padding: 9px 13px;
       font: 12px var(--sans); letter-spacing: .08em; cursor: pointer;
     }
-    .lightbox-image { position: relative; z-index: 1; display: grid; place-items: center; min-height: 180px; }
-    .lightbox-image img { display: block; max-width: 100%; max-height: calc(100vh - 130px); object-fit: contain; box-shadow: 0 8px 40px rgba(0,0,0,.35); }
-    .lightbox-caption { position: relative; z-index: 1; margin: 16px 0 0; color: #ead9c5; font: italic 15px var(--serif); }
+    .lightbox-image { position: relative; z-index: 1; display: grid; place-items: center; min-height: 180px; touch-action: pan-y; }
+    .lightbox-image img { display: block; max-width: 100%; max-height: calc(100vh - 190px); object-fit: contain; box-shadow: 0 8px 40px rgba(0,0,0,.35); }
+    .lightbox-bar { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 16px; }
+    .lightbox-meta { flex: 1; min-width: 0; }
+    .lightbox-caption { margin: 0; color: #ead9c5; font: italic 15px/1.4 var(--serif); }
+    .lightbox-counter { display: block; margin-top: 5px; color: #b9a999; font-size: 10px; letter-spacing: .18em; }
+    .lightbox-nav { flex: none; width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.28); background: transparent; color: #f8f0e5; font: 20px/1 var(--sans); cursor: pointer; transition: background .2s, color .2s; }
+    .lightbox-nav:hover, .lightbox-nav:focus-visible { background: #f8f0e5; color: #2a2523; }
     .lightbox-confetti { position: fixed; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
     .confetti-piece { position: absolute; top: -12vh; left: var(--x); width: var(--size); height: calc(var(--size) * 1.65); border-radius: 2px; background: var(--color); opacity: .9; animation: confetti-fall var(--duration) var(--delay) ease-in both; }
     @keyframes confetti-fall { 0% { transform: translate3d(0,-5vh,0) rotate(0deg); } 100% { transform: translate3d(var(--drift),110vh,0) rotate(var(--spin)); } }
@@ -142,16 +162,21 @@
       .moment h3 { margin: 10px 0 7px; }
       .gallery { padding: 76px 7%; }
       .gallery-head { display: block; }
-      .gallery-head p { margin-top: 17px; }
-      .photo-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 270px 180px 180px; gap: 9px; }
-      .photo-grid figure:first-child { grid-row: span 2; }
-      .photo-grid figure:last-child { grid-column: span 2; }
+      .gallery-aside { margin-top: 17px; text-align: left; }
+      .photo-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 9px; }
+      .photo-grid figure:first-child { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 1 / 1; }
+      .photo-grid figure:nth-child(2),
+      .photo-grid figure:nth-child(3) { grid-column: auto; grid-row: auto; aspect-ratio: 3 / 4; }
+      .photo-grid figure:last-child { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 3 / 2; }
       .wish { padding: 83px 8% 94px; }
       .wish:before { top: 35px; left: 8%; }
       .wish:after { bottom: 34px; right: 8%; }
       .hidden-wish.open { max-height: 330px; }
       .lightbox { padding: 18px 12px; }
-      .lightbox-image img { max-height: calc(100vh - 105px); }
+      .lightbox-image img { max-height: calc(100vh - 175px); }
+      .lightbox-bar { gap: 8px; margin-top: 12px; }
+      .lightbox-nav { width: 36px; height: 36px; font-size: 18px; }
+      .lightbox-caption { font-size: 14px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *:before, *:after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
@@ -163,7 +188,7 @@
   <div class="page">
     <header class="topline">
       <span><b class="heart">♥</b>С любовью</span>
-      <span>Сегодня — день Алёны</span>
+      <span>Праздник в твою честь</span>
     </header>
 
     <main>
@@ -171,11 +196,11 @@
         <div class="hero-copy">
           <div class="eyebrow">11 декабря · особенный день</div>
           <h1 id="page-title">С днём<br>рождения,<br><span>Алёна!</span></h1>
-          <p class="hero-intro">Есть люди, рядом с которыми всё становится <strong>надёжнее, теплее и как-то правильнее.</strong> Сегодня хочется сказать: как же здорово, что ты есть.</p>
+          <p class="hero-intro">Есть люди, рядом с которыми всё становится <strong>надёжнее, теплее и как-то правильнее.</strong> В этот день хочется сказать: как же здорово, что ты есть.</p>
           <a class="hero-link" href="#пожелание">Для тебя <b>↓</b></a>
         </div>
         <div class="hero-photo">
-          <img class="zoomable" src="photo_2026-12-14_18-47-19.jpg" alt="Улыбающаяся Алёна" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
+          <img class="zoomable" src="photo_2026-12-14_18-47-19.jpg" width="853" height="1280" alt="Улыбающаяся Алёна с бокалом в руке" data-caption="Твой день. Твоя улыбка." tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
           <div class="photo-note">Твой день. Твоя улыбка.</div>
         </div>
         <div class="side-mark" aria-hidden="true">С любовью — в этот день и всегда</div>
@@ -222,13 +247,16 @@
               <div class="section-kicker">Мгновения, которые хочется хранить</div>
               <h2 id="gallery-title">Тёплые кадры</h2>
             </div>
-            <p>Самое ценное — то, что рядом.</p>
+            <div class="gallery-aside">
+              <p>Самое ценное — то, что рядом.</p>
+              <span class="gallery-hint">Нажмите на фото, чтобы увеличить</span>
+            </div>
           </div>
           <div class="photo-grid">
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-13.jpg" alt="Алёна с детьми — семейный архивный снимок" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми"></figure>
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-18.jpg" alt="Алёна с близкими" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с близкими"></figure>
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-17.jpg" alt="Портрет Алёны" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: портрет Алёны"></figure>
-            <figure><img class="zoomable" src="photo_2026-12-14_18-47-19 (2).jpg" alt="Алёна — лёгкая и настоящая" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-13.jpg" width="640" height="640" alt="Алёна с детьми на семейном архивном снимке" data-caption="Алёна с детьми — семейный архив" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми, семейный архив"></figure>
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-18.jpg" width="853" height="1280" alt="Алёна с детьми на прогулке" data-caption="Алёна с детьми — подросли" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми — подросли"></figure>
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-17.jpg" width="936" height="1404" alt="Портрет Алёны в белом свитере" data-caption="Портрет Алёны" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: портрет Алёны"></figure>
+            <figure><img class="zoomable" src="photo_2026-12-14_18-47-19 (2).jpg" width="1280" height="853" alt="Алёна в белой футболке и джинсах сидит рядом с сумкой" data-caption="Алёна — лёгкая и настоящая" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
             </figure>
           </div>
         </div>
@@ -237,7 +265,7 @@
       <section class="wish" id="пожелание" aria-labelledby="wish-title">
         <div class="section-kicker">От всего сердца</div>
         <h2 id="wish-title">Пусть жизнь чаще<br>балует <em>тебя.</em></h2>
-        <p class="wish-lead">Сегодня можно не спешить, ничего не решать и просто принимать любовь.</p>
+        <p class="wish-lead">В свой день можно не спешить, ничего не решать и просто принимать любовь.</p>
         <button class="reveal-button" type="button" aria-expanded="false" aria-controls="hidden-wish">Открыть пожелание</button>
         <div class="hidden-wish" id="hidden-wish" aria-live="polite">
           <p>Алёна, пусть рядом всегда будут любимые люди, в доме — тепло и смех, а впереди — много поводов радоваться. Желаем здоровья, лёгкости, вдохновения и времени на себя. Оставайся такой же сильной, надёжной и прекрасной. С днём рождения! ♥</p>
@@ -248,7 +276,14 @@
       <button class="lightbox-close" type="button" aria-label="Закрыть просмотр">Закрыть ×</button>
       <div class="lightbox-confetti" aria-hidden="true"></div>
       <div class="lightbox-image"><img src="" alt=""></div>
-      <p class="lightbox-caption"></p>
+      <div class="lightbox-bar">
+        <button class="lightbox-nav lightbox-prev" type="button" aria-label="Предыдущее фото">←</button>
+        <div class="lightbox-meta">
+          <p class="lightbox-caption"></p>
+          <span class="lightbox-counter" aria-hidden="true"></span>
+        </div>
+        <button class="lightbox-nav lightbox-next" type="button" aria-label="Следующее фото">→</button>
+      </div>
     </dialog>
     <footer>С днём рождения, Алёна Владимировна. Этот день — о тебе.</footer>
   </div>
@@ -265,12 +300,20 @@
     const lightbox = document.querySelector('.lightbox');
     const lightboxImage = lightbox.querySelector('.lightbox-image img');
     const lightboxCaption = lightbox.querySelector('.lightbox-caption');
+    const lightboxCounter = lightbox.querySelector('.lightbox-counter');
     const confettiBox = lightbox.querySelector('.lightbox-confetti');
+    const photoTriggers = [...document.querySelectorAll('.zoomable')];
     const colors = ['#e9bd74', '#d87979', '#f4e8d2', '#a8bd91', '#dba1af'];
-    function openPhoto(photo) {
+    let currentPhoto = 0;
+    function showPhoto(index) {
+      currentPhoto = (index + photoTriggers.length) % photoTriggers.length;
+      const photo = photoTriggers[currentPhoto];
       lightboxImage.src = photo.currentSrc || photo.src;
       lightboxImage.alt = photo.alt;
-      lightboxCaption.textContent = photo.alt;
+      lightboxCaption.textContent = photo.dataset.caption || photo.alt;
+      lightboxCounter.textContent = `${currentPhoto + 1} / ${photoTriggers.length}`;
+    }
+    function celebrate() {
       confettiBox.replaceChildren();
       for (let i = 0; i < 48; i++) {
         const piece = document.createElement('span');
@@ -284,18 +327,40 @@
         piece.style.setProperty('--spin', `${Math.random() * 900 - 450}deg`);
         confettiBox.append(piece);
       }
+    }
+    function openPhoto(index) {
+      showPhoto(index);
+      celebrate();
       lightbox.showModal();
     }
-    document.querySelectorAll('.zoomable').forEach((photo) => {
-      photo.addEventListener('click', () => openPhoto(photo));
+    photoTriggers.forEach((photo, index) => {
+      photo.addEventListener('click', () => openPhoto(index));
       photo.addEventListener('keydown', (event) => {
         if (event.key === 'Enter' || event.key === ' ') {
           event.preventDefault();
-          openPhoto(photo);
+          openPhoto(index);
         }
       });
     });
     lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+    lightbox.querySelector('.lightbox-prev').addEventListener('click', () => showPhoto(currentPhoto - 1));
+    lightbox.querySelector('.lightbox-next').addEventListener('click', () => showPhoto(currentPhoto + 1));
+    lightbox.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') showPhoto(currentPhoto - 1);
+      if (event.key === 'ArrowRight') showPhoto(currentPhoto + 1);
+    });
+    let swipeStartX = null;
+    const photoStage = lightbox.querySelector('.lightbox-image');
+    photoStage.addEventListener('pointerdown', (event) => {
+      if (event.pointerType !== 'mouse') swipeStartX = event.clientX;
+    });
+    photoStage.addEventListener('pointerup', (event) => {
+      if (swipeStartX === null) return;
+      const distance = event.clientX - swipeStartX;
+      swipeStartX = null;
+      if (Math.abs(distance) > 45) showPhoto(currentPhoto + (distance < 0 ? 1 : -1));
+    });
+    photoStage.addEventListener('pointercancel', () => { swipeStartX = null; });
     lightbox.addEventListener('click', (event) => {
       if (event.target === lightbox) lightbox.close();
     });
