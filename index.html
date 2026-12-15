@@ -105,6 +105,42 @@
     .photo-grid figure:nth-child(3) img { object-position: center 28%; }
     .photo-grid figure:last-child img { object-position: center top; }
 
+    .painting {
+      position: relative; overflow: hidden; color: #f6efe5; padding: 112px 7% 122px;
+      background: radial-gradient(ellipse at 72% 42%, #405348 0%, #27342d 40%, #18201c 100%);
+    }
+    .painting::before {
+      content: ""; position: absolute; inset: 0; opacity: .5; pointer-events: none;
+      background-image: radial-gradient(rgba(255,255,255,.07) .7px, transparent .8px); background-size: 5px 5px;
+    }
+    .painting-inner { position: relative; max-width: 1120px; margin: auto; display: grid; grid-template-columns: 1.08fr .92fr; gap: 7%; align-items: center; }
+    .painting .section-kicker { color: #d3ad78; }
+    .painting h2 { margin: 16px 0 23px; font: 400 clamp(40px, 5vw, 66px)/1.04 var(--serif); letter-spacing: -.035em; }
+    .painting h2 em { color: #e4bd80; }
+    .painting-lead { margin: 0 0 18px; color: #f1e4d2; font: 21px/1.55 var(--serif); }
+    .painting-text { margin: 0; max-width: 420px; color: #c9c1b5; font: 16px/1.8 var(--serif); }
+    .painting-aside { margin: 30px 0 0; padding-left: 20px; border-left: 1px solid rgba(228,189,128,.5); color: #e4bd80; font: italic 17px/1.5 var(--serif); }
+    .painting-aside span { display: block; margin-top: 5px; color: #aeb7ad; font: 10px/1.6 var(--sans); letter-spacing: .16em; text-transform: uppercase; font-style: normal; }
+    .framed-painting { position: relative; isolation: isolate; justify-self: end; width: 100%; max-width: 500px; margin: 0; }
+    .framed-painting::before { content: ""; position: absolute; z-index: -1; inset: -26% -22%; background: radial-gradient(ellipse at 50% 45%, rgba(255,218,150,.25), rgba(255,218,150,.07) 38%, transparent 62%); pointer-events: none; }
+    .frame {
+      --frame-pad: clamp(20px, 3.2vw, 36px);
+      position: relative; padding: var(--frame-pad); border: 1px solid #2f1d0c;
+      background: linear-gradient(135deg, #4b2f14 0%, #b78a48 7%, #f7e0a1 16%, #c79b55 24%, #6f4a25 35%, #3f2914 44%, #c59a55 52%, #f8e3a6 60%, #bd904b 69%, #68451f 80%, #d7b06b 90%, #7e572c 96%, #3f2912 100%);
+      box-shadow: 0 28px 55px rgba(0,0,0,.55), 0 7px 0 #3b2611, 0 12px 20px rgba(0,0,0,.35), inset 0 0 0 2px rgba(255,235,170,.25);
+    }
+    .frame::before { content: ""; position: absolute; z-index: 2; inset: 8px; border: 1px solid rgba(255,240,190,.6); box-shadow: 0 0 0 3px rgba(66,42,17,.6), inset 0 0 0 2px rgba(71,46,20,.4); pointer-events: none; }
+    .frame::after { content: ""; position: absolute; z-index: 2; inset: var(--frame-pad); border: 2px solid #2f1d0c; box-shadow: inset 0 0 18px 5px rgba(0,0,0,.55), 0 0 0 1px rgba(255,226,157,.35); pointer-events: none; }
+    .frame img { display: block; width: 100%; height: auto; background: #2b2118; }
+    .frame .zoomable:focus-visible { outline: 3px solid #f7e0a1; outline-offset: -7px; }
+    .plaque {
+      width: fit-content; margin: 30px auto 0; padding: 9px 22px 10px; text-align: center; color: #302213;
+      background: linear-gradient(135deg, #b88d4e, #ecd190 42%, #be9552 70%, #e4c480);
+      border: 1px solid #6f4d25; box-shadow: 0 4px 10px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,245,205,.6);
+      font: 15px/1.2 var(--serif); letter-spacing: .04em;
+    }
+    .plaque small { display: block; margin-top: 4px; color: #5e4424; font: 9px/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase; }
+
     .wish { padding: 112px 7% 120px; text-align: center; position: relative; }
     .wish:before { content: "✳"; position: absolute; top: 60px; left: 12%; color: #d7c3a6; font-size: 25px; }
     .wish:after { content: "✳"; position: absolute; bottom: 67px; right: 13%; color: #d7c3a6; font-size: 19px; }
@@ -168,6 +204,14 @@
       .photo-grid figure:nth-child(2),
       .photo-grid figure:nth-child(3) { grid-column: auto; grid-row: auto; aspect-ratio: 3 / 4; }
       .photo-grid figure:last-child { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 3 / 2; }
+      .painting { padding: 78px 7% 88px; }
+      .painting-inner { grid-template-columns: 1fr; gap: 38px; }
+      .painting-copy { text-align: center; }
+      .painting-text { margin-left: auto; margin-right: auto; }
+      .painting-aside { display: inline-block; margin-top: 26px; padding: 15px 0 0; border-left: 0; border-top: 1px solid rgba(228,189,128,.5); }
+      .framed-painting { justify-self: center; max-width: 380px; }
+      .frame { --frame-pad: clamp(14px, 4.8vw, 24px); }
+      .plaque { margin-top: 24px; padding: 8px 20px 9px; font-size: 14px; }
       .wish { padding: 83px 8% 94px; }
       .wish:before { top: 35px; left: 8%; }
       .wish:after { bottom: 34px; right: 8%; }
@@ -259,6 +303,24 @@
             <figure><img class="zoomable" src="photo_2026-12-14_18-47-19 (2).jpg" width="1280" height="853" alt="Алёна в белой футболке и джинсах сидит рядом с сумкой" data-caption="Алёна — лёгкая и настоящая" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна">
             </figure>
           </div>
+        </div>
+      </section>
+
+      <section class="painting" id="portrait" aria-labelledby="painting-title">
+        <div class="painting-inner">
+          <div class="painting-copy">
+            <div class="section-kicker">Наш подарок</div>
+            <h2 id="painting-title">Портрет <em>маслом</em></h2>
+            <p class="painting-lead">Классика не стареет — как и настоящая красота.</p>
+            <p class="painting-text">Этот портрет родился из самого нежного твоего кадра: тёплый свет, золото рамы и много любви. Пусть он напоминает, что ты прекрасна в любую эпоху.</p>
+            <p class="painting-aside">Нажмите на картину, чтобы рассмотреть её вблизи<span>Портрет маслом · подарок с любовью</span></p>
+          </div>
+          <figure class="framed-painting">
+            <div class="frame">
+              <img class="zoomable" src="alena-portrait-oil.jpg" width="1200" height="1800" alt="Классический портрет Алёны маслом: она в белом свитере на тёмном фоне" data-caption="Алёна. Портрет маслом" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить картину: Алёна, портрет маслом">
+            </div>
+            <figcaption class="plaque">Алёна<small>Портрет маслом</small></figcaption>
+          </figure>
         </div>
       </section>
 
