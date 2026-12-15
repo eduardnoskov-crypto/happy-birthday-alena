@@ -138,7 +138,7 @@
     .painting-text { margin: 0; max-width: 420px; color: #c9c1b5; font: 16px/1.8 var(--serif); }
     .painting-aside { margin: 30px 0 0; padding-left: 20px; border-left: 1px solid rgba(228,189,128,.5); color: #e4bd80; font: italic 17px/1.5 var(--serif); }
     .painting-aside span { display: block; margin-top: 5px; color: #aeb7ad; font: 10px/1.6 var(--sans); letter-spacing: .16em; text-transform: uppercase; font-style: normal; }
-    .framed-painting { position: relative; isolation: isolate; justify-self: end; width: 100%; max-width: 500px; margin: 0; }
+    .framed-painting { position: relative; isolation: isolate; justify-self: end; width: 100%; max-width: 500px; margin: 0; cursor: zoom-in; }
     .framed-painting::before { content: ""; position: absolute; z-index: -1; inset: -26% -22%; background: radial-gradient(ellipse at 50% 45%, rgba(255,218,150,.25), rgba(255,218,150,.07) 38%, transparent 62%); pointer-events: none; }
     .frame {
       --frame-pad: clamp(20px, 3.2vw, 36px);
@@ -170,9 +170,9 @@
     .hidden-wish.open { max-height: 330px; margin-top: 29px; opacity: 1; }
     .hidden-wish p { color: #5d5149; font: 19px/1.8 var(--serif); margin: 0; }
     .lightbox {
-      position: fixed; inset: 0; margin: auto; padding: 28px;
-      width: min(920px, calc(100vw - 32px)); max-width: none;
-      max-height: calc(100vh - 32px); overflow: visible;
+      position: fixed; inset: 0; margin: auto; padding: 20px 24px 14px;
+      width: min(1040px, calc(100vw - 20px)); max-width: none;
+      max-height: calc(100vh - 20px); overflow: visible;
       border: 1px solid rgba(255,255,255,.32); background: #211d1c; color: #fff;
       box-shadow: 0 24px 100px rgba(0,0,0,.45); text-align: center;
     }
@@ -184,7 +184,7 @@
       font: 12px var(--sans); letter-spacing: .08em; cursor: pointer;
     }
     .lightbox-image { position: relative; z-index: 1; display: grid; place-items: center; min-height: 180px; touch-action: pan-y; }
-    .lightbox-image img { display: block; max-width: 100%; max-height: calc(100vh - 190px); object-fit: contain; box-shadow: 0 8px 40px rgba(0,0,0,.35); }
+    .lightbox-image img { display: block; max-width: 100%; max-height: calc(100vh - 145px); object-fit: contain; box-shadow: 0 8px 40px rgba(0,0,0,.35); }
     .lightbox-bar { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 16px; }
     .lightbox-meta { flex: 1; min-width: 0; }
     .lightbox-caption { margin: 0; color: #ead9c5; font: italic 15px/1.4 var(--serif); }
@@ -249,8 +249,8 @@
       .wish:before { top: 35px; left: 8%; }
       .wish:after { bottom: 34px; right: 8%; }
       .hidden-wish.open { max-height: 480px; }
-      .lightbox { padding: 18px 12px; }
-      .lightbox-image img { max-height: calc(100vh - 175px); }
+      .lightbox { padding: 16px 4px 10px; width: calc(100vw - 8px); max-height: calc(100vh - 8px); }
+      .lightbox-image img { max-height: calc(100vh - 105px); }
       .lightbox-bar { gap: 8px; margin-top: 12px; }
       .lightbox-nav { width: 36px; height: 36px; font-size: 18px; }
       .lightbox-caption { font-size: 14px; }
@@ -353,9 +353,9 @@
           <div class="photo-grid">
             <figure class="photo--archive"><img class="zoomable" src="photo_2026-12-14_18-47-13.jpg" width="640" height="640" alt="Алёна с детьми на семейном архивном снимке" data-caption="Алёна с детьми — семейный архив" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми, семейный архив"></figure>
             <figure class="photo--grown"><img class="zoomable" src="photo_2026-12-14_18-47-18.jpg" width="853" height="1280" alt="Алёна с детьми на прогулке" data-caption="Алёна с детьми — подросли" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна с детьми — подросли"></figure>
-            <figure class="photo--portrait"><img class="zoomable" src="photo_2026-12-14_18-47-17.jpg" width="936" height="1404" alt="Портрет Алёны в белом свитере" data-caption="Портрет Алёны" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: портрет Алёны"></figure>
+            <figure class="photo--portrait"><img class="zoomable" src="photo_2026-12-14_18-47-17.jpg" width="936" height="1404" alt="Алёна в белом свитере" data-caption="Нежность и свет" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна в белом свитере"></figure>
             <figure class="photo--casual"><img class="zoomable" src="photo_2026-12-14_18-47-19 (2).jpg" width="1280" height="853" alt="Алёна в белой футболке и джинсах сидит рядом с сумкой" data-caption="Алёна — лёгкая и настоящая" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна"></figure>
-            <figure class="photo--elegant"><img class="zoomable" src="photo_2026-12-15_17-46-56.jpg" width="596" height="1060" alt="Алёна в чёрном бархатном жакете на бирюзовом фоне" data-caption="Элегантность и достоинство" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна, элегантный портрет"></figure>
+            <figure class="photo--elegant"><img class="zoomable" src="photo_2026-12-15_17-46-56.jpg" width="596" height="1060" alt="Алёна в чёрном бархатном жакете на бирюзовом фоне" data-caption="Элегантность и достоинство" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить фото: Алёна, элегантный образ"></figure>
           </div>
         </div>
       </section>
@@ -364,16 +364,16 @@
         <div class="painting-inner">
           <div class="painting-copy">
             <div class="section-kicker">Наш подарок</div>
-            <h2 id="painting-title">Портрет <em>маслом</em></h2>
+            <h2 id="painting-title">Красота <em>вне времени</em></h2>
             <p class="painting-lead">Классика не стареет — как и настоящая красота.</p>
-            <p class="painting-text">Этот портрет родился из самого нежного твоего кадра: тёплый свет, золото рамы и много любви. Пусть он напоминает, что ты прекрасна в любую эпоху.</p>
-            <p class="painting-aside">Нажмите на картину, чтобы рассмотреть её вблизи<span>Портрет маслом · подарок с любовью</span></p>
+            <p class="painting-text">Эта картина родилась из самого нежного твоего кадра: тёплый свет, золото рамы и много любви. Пусть она напоминает, что ты прекрасна в любую эпоху.</p>
+            <p class="painting-aside">Нажмите на картину, чтобы рассмотреть её вблизи<span>С любовью, в твой день</span></p>
           </div>
           <figure class="framed-painting">
             <div class="frame">
-              <img class="zoomable" src="alena-portrait-oil.jpg" width="1200" height="1800" alt="Классический портрет Алёны маслом: она в белом свитере на тёмном фоне" data-caption="Алёна. Портрет маслом" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить картину: Алёна, портрет маслом">
+              <img class="zoomable" src="alena-portrait-oil.jpg" width="1200" height="1800" alt="Классическая живописная картина: Алёна в белом свитере на тёмном фоне" data-caption="Алёна. Красота вне времени" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Увеличить картину: Алёна">
             </div>
-            <figcaption class="plaque">Алёна<small>Портрет маслом</small></figcaption>
+            <figcaption class="plaque">Алёна<small>Красота вне времени</small></figcaption>
           </figure>
         </div>
       </section>
@@ -458,6 +458,14 @@
         }
       });
     });
+    const framedPainting = document.querySelector('.framed-painting');
+    if (framedPainting) {
+      const paintingPhoto = framedPainting.querySelector('.zoomable');
+      framedPainting.addEventListener('click', (event) => {
+        if (event.target.closest('.zoomable')) return;
+        openPhoto(photoTriggers.indexOf(paintingPhoto));
+      });
+    }
     lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
     lightbox.querySelector('.lightbox-prev').addEventListener('click', () => showPhoto(currentPhoto - 1));
     lightbox.querySelector('.lightbox-next').addEventListener('click', () => showPhoto(currentPhoto + 1));
@@ -482,7 +490,6 @@
     });
     lightbox.addEventListener('close', () => {
       confettiBox.replaceChildren();
-      lightboxImage.removeAttribute('src');
     });
   </script>
 </body>
